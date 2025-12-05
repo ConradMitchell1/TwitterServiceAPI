@@ -1,0 +1,6 @@
+@TwitterServiceAPI_HostAddress = http://localhost:5053
+
+GET {{TwitterServiceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
